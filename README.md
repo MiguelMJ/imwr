@@ -20,3 +20,5 @@ Para añadir tu página web al anillo, debe cumplir estas condiciones:
     El uso de minúsculas (`imwr` y no `IMWR`) es obligatorio. El estilo (fuente tipográfica, color) queda a elección del sitio.
 
     Esta referencia debe existir en la página web en el momento de abrir la PR, o de lo contrario ésta será rechazada.
+1. La PR debe consistir en una modificación del `index.html`, añadiendo un elemento a la lista con los enlaces al sitio web.
+   - Opcionalmente, pueden añadirse también sus feeds RSS y/o TWTXT. De añadirlos, deberán usar las clases `feed-rss` y/o `feed-twtxt`.
